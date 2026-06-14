@@ -1,0 +1,8 @@
+{
+  "name": "x-twitter-scraper",
+  "version": "1.0.0",
+  "description": "Integrate Xquik X data workflows into apps and agents with REST API, MCP, webhooks, and SDKs",
+  "author": {
+    "name": "Xquik"
+  }
+}

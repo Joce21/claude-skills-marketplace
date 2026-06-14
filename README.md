@@ -18,6 +18,7 @@ A collection of skills for [Claude Code](https://claude.ai/code) that enhance so
 | **improve-codebase-architecture** | Explore a codebase to find architectural improvement opportunities, focusing on testability and deep modules |
 | **ubiquitous-language** | Extract a DDD-style ubiquitous language glossary from the current conversation |
 | **git-guardrails-claude-code** | Set up Claude Code hooks to block dangerous git commands before they execute |
+| **x-twitter-scraper** | Integrate Xquik X data workflows into apps and agents with REST API, MCP, webhooks, and SDKs |
 
 ## Installation
 
