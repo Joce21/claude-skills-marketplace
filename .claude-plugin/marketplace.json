@@ -88,6 +88,13 @@
       "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources",
       "version": "1.0.0",
       "author": { "name": "jpedneau" }
+    },
+    {
+      "name": "x-twitter-scraper",
+      "source": "./x-twitter-scraper",
+      "description": "Integrate Xquik X data workflows into apps and agents with REST API, MCP, webhooks, and SDKs",
+      "version": "1.0.0",
+      "author": { "name": "Xquik" }
     }
   ]
 }
